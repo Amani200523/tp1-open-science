@@ -1,2 +1,19 @@
-# tp1-open-science
-Analyse de courbes de croissance bactérienne
+Titre 
+
+Courbes de croissance bactérienne
+
+Objectif
+
+Analyser les courbes de croissance bactérienne.
+
+Description des données
+
+Les données représentent les mesures de DO600, réalisées chaque heure pendant 12 h.
+
+Nom
+
+Zaoui Amani Amina 
+
+Licence
+
+MIT License
