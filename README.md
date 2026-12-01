@@ -21,3 +21,5 @@ MIT License
 Méthode
 
 Le taux de croissance est calculé sur la phase exponentielle.
+Remarque
+Les données permettent de comparer la croissance bactérienne dans différentes conditions.
